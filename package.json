@@ -1,6 +1,27 @@
 {
   "name": "bytepack-studio",
   "version": "0.1.0",
+  "description": "Static browser tool that wraps pasted text, JSON or SVG markup in a SHA-256 hashed JSON envelope and shows whether it fits Solana's 4,096-byte transaction v1 limit. Text only: no media upload, compression, splitting or inscription. Runs locally.",
+  "keywords": [
+    "solana",
+    "transaction-v1",
+    "json",
+    "sha256",
+    "svg",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/bytepack-studio/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/bytepack-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/bytepack-studio/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

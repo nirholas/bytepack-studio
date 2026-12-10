@@ -2,7 +2,7 @@
   "slug": "bytepack-studio",
   "name": "Bytepack Studio",
   "kind": "art",
-  "description": "Pack text, JSON, SVG, and tiny media into size-safe Solana v1 inscription envelopes.",
+  "description": "Static browser tool that wraps pasted text, JSON or SVG markup in a SHA-256 hashed JSON envelope and shows whether it fits Solana's 4,096-byte transaction v1 limit. Text only: no media upload, compression, splitting or inscription. Runs locally.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,
